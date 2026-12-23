@@ -1,0 +1,77 @@
+.finish-container {
+  background: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.finish-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.finish-logo {
+  width: 140px;
+}
+
+.finish-signin {
+  text-decoration: none;
+  font-weight: 600;
+  color: black;
+}
+
+/* CONTENT */
+.finish-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-top: 60px;
+}
+
+/* DEVICE IMAGE */
+.device-image {
+  width: 220px;
+  margin-bottom: 30px;
+}
+
+/* TEXT */
+.step-text {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.finish-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color:black;
+}
+
+.finish-desc {
+  font-size: 18px;
+  max-width: 420px;
+  line-height: 1.4;
+  margin-bottom: 30px;
+  color: black;
+}
+
+/* BUTTON */
+.send-link-btn {
+  background: #e50914;
+  color: white;
+  border: none;
+  padding: 16px 40px;
+  font-size: 18px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.send-link-btn:hover {
+  background: #f6121d;
+}

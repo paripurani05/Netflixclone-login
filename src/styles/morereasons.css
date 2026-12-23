@@ -1,0 +1,74 @@
+.more-reasons {
+  width: 100%;
+  padding: 40px 20px;
+  color: white;
+}
+
+.more-reasons h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+/* GRID (DESKTOP) */
+.reasons-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* CARD STYLING */
+.reason-card {
+  background: linear-gradient(135deg, #1a1630, #0c0a1e);
+  padding: 25px;
+  border-radius: 12px;
+  height: 250px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: 0.3s ease;
+  border: 1px solid #2b2547;
+}
+
+.reason-card:hover {
+  transform: translateY(-5px);
+  border-color: #7f57ff;
+}
+
+.reason-text h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.reason-text p {
+  font-size: 15px;
+  opacity: 0.8;
+  line-height: 1.4;
+}
+
+/* ICON */
+.reason-icon {
+  width: 55px;
+  height: 55px;
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+}
+
+/* 📱 MOBILE VIEW */
+@media (max-width: 768px) {
+  .reasons-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reason-card {
+    height: auto;
+    padding: 20px;
+  }
+
+  .reason-icon {
+    width: 50px;
+    height: 50px;
+  }
+}

@@ -1,0 +1,50 @@
+.hero {
+  height: 100vh;
+  background: url("../assets/background.jpg") center/cover no-repeat;
+  position: relative;
+}
+
+.hero-overlay {
+  height: 100%;
+  background: rgba(0,0,0,0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 800px;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.hero-content h2 {
+  margin: 20px 0;
+  font-size: 1.5rem;
+}
+
+.hero-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.hero-form input {
+  flex: 1;
+  padding: 16px;
+  font-size: 1rem;
+}
+
+.hero-form button {
+  background: #e50914;
+  border: none;
+  color: #fff;
+  padding: 16px 24px;
+  font-size: 1.1rem;
+  cursor: pointer;
+}

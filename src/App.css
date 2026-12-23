@@ -1,0 +1,41 @@
+:root {
+  --netflix-red: #e50914;
+  --bg-black: #000;
+  --muted: #b3b3b3;
+}
+
+/* GLOBAL RESET */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* REMOVE HEIGHT LOCK ❌ */
+/* DO NOT set height: 100% or 100vh on html/body/root */
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg-black);
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* APP WRAPPER */
+.app {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* OPTIONAL CONTAINER */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}

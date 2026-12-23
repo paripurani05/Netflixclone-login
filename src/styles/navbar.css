@@ -1,0 +1,81 @@
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+/* LOGO */
+.logo {
+  height: 40px;
+}
+
+/* RIGHT SIDE */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* 🌐 LANGUAGE BOX (BLACK BACKGROUND ONLY HERE) */
+.language-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 6px 12px;
+  background: rgba(0, 0, 0, 0.7);   /* ✅ BLACK BACKGROUND */
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+.language-box .globe {
+  font-size: 14px;
+  color: white;
+}
+
+/* LANGUAGE DROPDOWN */
+.language-select {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+}
+
+.language-select option {
+  color: black; /* dropdown text color */
+}
+
+/* 🔴 SIGN IN BUTTON (NO BLACK BG) */
+.signin-btn {
+  padding: 8px 16px;
+  border-radius: 4px;
+  background-color: #e50914;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.signin-btn:hover {
+  background-color: #f6121d;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  .logo {
+    height: 30px;
+  }
+}

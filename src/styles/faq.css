@@ -1,0 +1,96 @@
+.faq {
+  padding: 70px 0;
+  background: black;
+  color: #fff;
+
+  /* ✅ Netflix-style width & centering */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* HEADING */
+.faq h2 {
+  font-size: 40px;
+  font-weight: 700;
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+/* FAQ LIST */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* EACH QUESTION BOX */
+.faq-item {
+  background: #2d2d2d;
+}
+
+/* QUESTION ROW */
+.faq-q {
+  width: 100%;
+  padding: 24px;
+  text-align: left;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 24px;
+  font-weight: 400;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* HOVER EFFECT */
+.faq-q:hover {
+  background: #3a3a3a;
+}
+
+/* ANSWER */
+.faq-a {
+  padding: 24px;
+  font-size: 20px;
+  line-height: 1.5;
+  color: #ddd;
+  border-top: 1px solid #000;
+  display: none;
+}
+
+/* OPEN STATE */
+.faq-item.open .faq-a {
+  display: block;
+}
+
+/* + ICON */
+.toggle {
+  font-size: 36px;
+  font-weight: 300;
+  transition: transform 0.3s ease;
+}
+
+/* ROTATE + TO X */
+.faq-item.open .toggle {
+  transform: rotate(45deg);
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .faq {
+    padding: 50px 20px;
+  }
+
+  .faq h2 {
+    font-size: 28px;
+  }
+
+  .faq-q {
+    font-size: 18px;
+  }
+
+  .faq-a {
+    font-size: 16px;
+  }
+}

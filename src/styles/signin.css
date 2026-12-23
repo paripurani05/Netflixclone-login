@@ -1,0 +1,226 @@
+/* ============================= */
+/* CONTAINER & BACKGROUND */
+/* ============================= */
+
+.signin-container {
+  background: url("../assets/background.jpg") center/cover no-repeat;
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Dark overlay */
+.signin-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: 1;
+}
+
+/* ============================= */
+/* LOGO */
+/* ============================= */
+
+.signin-logo {
+  position: absolute;
+  top: 20px;
+  left: 40px;
+  width: 160px;
+  z-index: 10;
+  cursor: pointer;
+}
+
+/* ============================= */
+/* CONTENT WRAPPER */
+/* pushes footer down */
+/* ============================= */
+
+.signin-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 80px;      /* controls top space */
+  padding-bottom: 60px;   /* space before footer */
+  position: relative;
+  z-index: 2;
+}
+
+/* ============================= */
+/* SIGN-IN BOX */
+/* ============================= */
+
+.signin-box {
+  width: 450px;
+  padding: 40px;
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 5px;
+  color: white;
+}
+
+.signin-box h2 {
+  margin-bottom: 20px;
+}
+
+/* ============================= */
+/* INPUTS */
+/* ============================= */
+
+.signin-box input {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  border-radius: 4px;
+  border: none;
+  background: #333;
+  color: white;
+  font-size: 15px;
+}
+
+.signin-box input::placeholder {
+  color: #8c8c8c;
+}
+
+/* ============================= */
+/* BUTTONS */
+/* ============================= */
+
+.signin-button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.signin-button:hover {
+  background: #f6121d;
+}
+
+.code-button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  background: #444;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* ============================= */
+/* OR TEXT */
+/* ============================= */
+
+.or {
+  text-align: center;
+  margin: 14px 0;
+  color: #b3b3b3;
+}
+
+/* ============================= */
+/* FORGOT PASSWORD */
+/* ============================= */
+
+.forgot {
+  text-align: center;
+  margin-top: 12px;
+  cursor: pointer;
+  color: white;
+}
+
+.forgot:hover {
+  text-decoration: underline;
+}
+
+/* ============================= */
+/* REMEMBER ME */
+/* ============================= */
+
+.remember-row {
+  margin-top: 16px;
+}
+
+.remember-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #b3b3b3;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.remember-label input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* ============================= */
+/* NEW TO NETFLIX */
+/* ============================= */
+
+.new-netflix {
+  margin-top: 22px;
+  font-size: 14px;
+  color: #b3b3b3;
+}
+
+.new-netflix a {
+  color: white;
+  text-decoration: none;
+}
+
+.new-netflix a:hover {
+  text-decoration: underline;
+}
+
+/* ============================= */
+/* CAPTCHA TEXT */
+/* ============================= */
+
+.captcha-text {
+  font-size: 12px;
+  margin-top: 10px;
+  margin-bottom: 0;
+  color: #8c8c8c;
+  line-height: 1.4;
+}
+
+.captcha-text span {
+  color: #0071eb;
+  cursor: pointer;
+}
+
+.captcha-text span:hover {
+  text-decoration: underline;
+}
+/* ============================= */
+/* SUCCESS & ERROR MESSAGES */
+/* ============================= */
+
+.success-msg {
+  background: #2ecc71;
+  color: white;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.error-msg {
+  background: #e50914;
+  color: white;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-weight: 600;
+}
